@@ -43,7 +43,7 @@ const Toggle = ({ children }) => {
                 reactLocalStorage.set('darkTheme', false)
               }
             }}
-            className="fixed right-6 top-6 md:top-24 text-yellow-600 hover:text-yellow-500 z-[60] p-3 rounded-full bg-zinc-100/50 dark:bg-zinc-800/50 backdrop-blur-md shadow-lg transition-all hover:scale-110 border border-zinc-200 dark:border-zinc-700"
+            className="fixed right-6 top-24 text-yellow-600 hover:text-yellow-500 z-40 p-3 rounded-full bg-zinc-100/50 dark:bg-zinc-800/50 backdrop-blur-md shadow-lg transition-all hover:scale-110 border border-zinc-200 dark:border-zinc-700"
           >
             <span className="relative block w-6 h-6 overflow-hidden">
               <motion.span
